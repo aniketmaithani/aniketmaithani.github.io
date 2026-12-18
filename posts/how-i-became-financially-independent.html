@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How I Became Financially Independent, One Payday at a Time — aniketmaithani.net</title>
+  <meta name="description" content="From buying my first car to crossing ₹7 crore: mutual funds, startup equity, a few angel exits and property, and what financial independence actually bought me.">
+  <meta property="og:title" content="How I Became Financially Independent, One Payday at a Time — aniketmaithani.net">
+  <meta property="og:description" content="From buying my first car to crossing ₹7 crore: mutual funds, startup equity, a few angel exits and property, and what financial independence actually bought me.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <style>
+
+@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:          #fafaf8;
+  --surface:     #ffffff;
+  --surface-2:   #f5f5f0;
+  --border:      #e8e8e4;
+  --text:        #1d1d1f;
+  --text-2:      #6e6e73;
+  --text-3:      #aeaeb2;
+  --accent:      #0071e3;
+  --accent-2:    #00b4d8;
+  --tag-bg:      #f0f0eb;
+  --tag-text:    #3a3a3c;
+  --code-bg:     #1e1e2e;
+  --code-text:   #cdd6f4;
+  --radius:      12px;
+  --radius-sm:   6px;
+  --font-sans:   'Newsreader', Georgia, serif;
+  --font-ui:     -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --font-mono:   'JetBrains Mono', 'SF Mono', monospace;
+  --shadow-sm:   0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow:      0 4px 24px rgba(0,0,0,.08);
+  --shadow-lg:   0 20px 60px rgba(0,0,0,.1);
+  --max-w:       680px;
+  --max-w-wide:  1100px;
+  --transition:  0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ── Navigation ── */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(250,250,248,.85);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 52px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-brand {
+  font-family: var(--font-ui);
+  font-size: 15px; font-weight: 600;
+  color: var(--text); text-decoration: none;
+  letter-spacing: -0.3px;
+}
+.nav-brand span { color: var(--accent); }
+.nav-links { display: flex; gap: 8px; }
+.nav-links a {
+  font-family: var(--font-ui);
+  font-size: 13px; font-weight: 400;
+  color: var(--text-2); text-decoration: none;
+  padding: 5px 12px; border-radius: 20px;
+  transition: all var(--transition);
+}
+.nav-links a:hover { background: var(--surface-2); color: var(--text); }
+
+/* ── Hero ── */
+.hero {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 80px 24px 60px;
+  border-bottom: 1px solid var(--border);
+}
+.hero-label {
+  font-family: var(--font-ui);
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 16px;
+}
+.hero h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 300; line-height: 1.1;
+  letter-spacing: -1.5px; color: var(--text);
+  max-width: 600px;
+}
+.hero h1 em { font-style: italic; color: var(--text-2); }
+.hero p {
+  font-family: var(--font-ui);
+  font-size: 15px; color: var(--text-2);
+  margin-top: 16px; max-width: 440px;
+  line-height: 1.6;
+}
+
+/* ── Tag filter bar ── */
+.filter-bar {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 24px 24px 0;
+  display: flex; gap: 8px; flex-wrap: wrap;
+  align-items: center;
+}
+.filter-label {
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3);
+  font-weight: 500; margin-right: 4px;
+}
+.filter-tag {
+  font-family: var(--font-ui);
+  font-size: 12px; font-weight: 500;
+  padding: 5px 14px; border-radius: 20px;
+  background: var(--tag-bg); color: var(--tag-text);
+  border: 1px solid transparent;
+  cursor: pointer; transition: all var(--transition);
+  text-decoration: none;
+}
+.filter-tag:hover, .filter-tag.active {
+  background: var(--text); color: var(--bg);
+}
+
+/* ── Post grid ── */
+.posts-section {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 32px 24px 80px;
+}
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2px;
+}
+.post-card {
+  background: var(--surface);
+  padding: 32px 28px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  transition: all var(--transition);
+  text-decoration: none; color: inherit;
+  display: block; position: relative;
+  overflow: hidden;
+}
+.post-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0;
+  width: 3px; height: 0;
+  background: linear-gradient(to bottom, var(--accent), var(--accent-2));
+  transition: height var(--transition);
+}
+.post-card:hover::before { height: 100%; }
+.post-card:hover { z-index: 1; box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+
+.card-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+.card-tag {
+  font-family: var(--font-ui);
+  font-size: 10px; font-weight: 600;
+  letter-spacing: 0.8px; text-transform: uppercase;
+  color: var(--accent); padding: 3px 0;
+}
+.card-title {
+  font-size: 18px; font-weight: 400;
+  line-height: 1.35; letter-spacing: -0.3px;
+  color: var(--text); margin-bottom: 10px;
+}
+.card-desc {
+  font-family: var(--font-ui);
+  font-size: 13px; color: var(--text-2);
+  line-height: 1.55; margin-bottom: 20px;
+}
+.card-meta {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3);
+}
+.card-meta .dot { width: 3px; height: 3px; background: var(--border); border-radius: 50%; }
+
+/* ── Post page ── */
+.post-container {
+  max-width: var(--max-w);
+  margin: 60px auto 100px;
+  padding: 0 24px;
+}
+.post-header { margin-bottom: 48px; }
+.post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.post-tag {
+  font-family: var(--font-ui);
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: var(--accent); text-decoration: none;
+  padding: 4px 10px; border-radius: 4px;
+  background: rgba(0,113,227,.06);
+  transition: all var(--transition);
+}
+.post-tag:hover { background: var(--accent); color: white; }
+.post-title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 400; line-height: 1.15;
+  letter-spacing: -1px; color: var(--text);
+  margin-bottom: 16px;
+}
+.post-meta {
+  display: flex; align-items: center; gap: 16px;
+  font-family: var(--font-ui); font-size: 13px; color: var(--text-2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0; margin-top: 20px;
+}
+.post-meta time { font-weight: 500; color: var(--text); }
+.post-meta .sep { color: var(--border); }
+
+/* ── Article content ── */
+.post-body { font-size: 17px; line-height: 1.75; }
+.post-body h2 {
+  font-size: 24px; font-weight: 400;
+  letter-spacing: -0.5px;
+  margin: 48px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.post-body h3 {
+  font-size: 19px; font-weight: 400;
+  margin: 36px 0 12px; color: var(--text);
+}
+.post-body p { margin-bottom: 20px; color: var(--text); }
+.post-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.post-body a:hover { text-decoration: none; }
+.post-body strong { font-weight: 600; }
+.post-body em { font-style: italic; color: var(--text-2); }
+.post-body ul, .post-body ol { margin: 0 0 20px 24px; }
+.post-body li { margin-bottom: 6px; }
+
+/* ── Code blocks ── */
+.post-body .code-block, .post-body pre {
+  background: var(--code-bg);
+  color: var(--code-text);
+  font-family: var(--font-mono);
+  font-size: 13.5px; line-height: 1.65;
+  padding: 24px 28px;
+  border-radius: var(--radius);
+  overflow-x: auto;
+  margin: 28px 0;
+  border: 1px solid rgba(255,255,255,.06);
+}
+.post-body code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  background: var(--surface-2);
+  color: #e06c75;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.post-body pre code {
+  background: transparent; color: inherit; padding: 0; border-radius: 0;
+}
+
+/* ── Blockquote ── */
+.post-body blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 28px 0; padding: 16px 24px;
+  background: rgba(0,113,227,.04);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-style: italic; color: var(--text-2);
+}
+
+/* ── Back link ── */
+.back-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-ui); font-size: 13px;
+  color: var(--text-2); text-decoration: none;
+  margin-bottom: 48px;
+  transition: color var(--transition);
+}
+.back-link:hover { color: var(--text); }
+.back-link svg { width: 14px; height: 14px; }
+
+/* ── Footer ── */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 40px 24px;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3);
+  letter-spacing: 0.2px;
+}
+footer a { color: var(--text-2); text-decoration: none; }
+footer a:hover { color: var(--text); }
+.footer-inner { max-width: var(--max-w-wide); margin: 0 auto; }
+
+/* ── Empty state ── */
+.empty-state {
+  text-align: center; padding: 80px 24px;
+  font-family: var(--font-ui); color: var(--text-3);
+}
+.empty-state h3 { font-size: 18px; margin-bottom: 8px; color: var(--text-2); }
+
+/* ── Tags page ── */
+.tags-section {
+  max-width: var(--max-w-wide);
+  margin: 60px auto;
+  padding: 0 24px 80px;
+}
+.tags-section h2 {
+  font-size: 13px; font-weight: 600;
+  letter-spacing: 1.2px; text-transform: uppercase;
+  color: var(--text-3); margin-bottom: 32px;
+}
+.tag-group { margin-bottom: 48px; }
+.tag-group-name {
+  font-family: var(--font-ui);
+  font-size: 20px; font-weight: 300;
+  letter-spacing: -0.3px;
+  color: var(--text); margin-bottom: 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+.tag-count {
+  font-size: 12px; font-weight: 600;
+  color: var(--accent);
+  background: rgba(0,113,227,.08);
+  padding: 3px 8px; border-radius: 10px;
+}
+.tag-posts { display: flex; flex-direction: column; gap: 2px; }
+.tag-post-link {
+  display: flex; align-items: baseline;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-decoration: none; color: var(--text);
+  font-size: 15px; transition: all var(--transition);
+  border-radius: 0;
+}
+.tag-post-link:hover { background: var(--surface-2); padding-left: 20px; }
+.tag-post-date {
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3); flex-shrink: 0;
+}
+
+/* ── Reading progress bar ── */
+.progress-bar {
+  position: fixed; top: 52px; left: 0;
+  height: 2px; width: 0%;
+  background: linear-gradient(to right, var(--accent), var(--accent-2));
+  z-index: 200; transition: width 0.1s linear;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .nav-inner { padding: 0 16px; }
+  .hero { padding: 48px 16px 40px; }
+  .posts-section, .filter-bar, .tags-section { padding-left: 16px; padding-right: 16px; }
+  .posts-grid { grid-template-columns: 1fr; }
+  .post-container { padding: 0 16px; margin-top: 32px; }
+}
+
+
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/index.html" class="nav-brand">aniketmaithani<span>.net</span></a>
+    <div class="nav-links">
+      <a href="/index.html">Writing</a>
+      <a href="/tags.html">Tags</a>
+      <a href="https://aniketmaithani.net" target="_blank">Home</a>
+    </div>
+  </div>
+</nav>
+
+<div class="progress-bar" id="progress"></div>
+<div class="post-container">
+  <a class="back-link" href="../index.html">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M10 12L6 8l4-4"/>
+    </svg>
+    All posts
+  </a>
+  <header class="post-header">
+    <div class="post-tags"><a class="post-tag" href="../tags.html#personal">#personal</a><a class="post-tag" href="../tags.html#money">#money</a><a class="post-tag" href="../tags.html#investing">#investing</a><a class="post-tag" href="../tags.html#career">#career</a><a class="post-tag" href="../tags.html#startups">#startups</a><a class="post-tag" href="../tags.html#angel-investing">#angel-investing</a></div>
+    <h1 class="post-title">How I Became Financially Independent, One Payday at a Time</h1>
+    <div class="post-meta">
+      <time datetime="2026-01-25T00:00:00">January 25, 2026</time>
+      <span class="sep">·</span>
+      <span>Aniket Maithani</span>
+      <span class="sep">·</span>
+      <span>16 min read</span>
+    </div>
+  </header>
+  <article class="post-body">
+    <p>If you’d told me when I started working that I would eventually own a car, I’d have had a few questions. Which one? Automatic? Did I get the top model or did I suddenly become sensible at the showroom?</p>
+<p>If you’d told me I’d be investing in properties, putting my own money into startups and writing about becoming financially independent, I’d have assumed you had me confused with somebody else.</p>
+<p>For the record, I got the top model. Automatic.</p>
+<p>I’ve been thinking about that car quite a bit while trying to write this. Of all the financial milestones I could begin with, it’s funny that this is the one I keep coming back to. I think it’s because, long before I could picture what a crore of rupees looked like, I could picture myself driving my own car.</p>
+<p>And now, by God’s grace, here I am trying to explain how I crossed ₹7 crore.</p>
+<p>Before I go any further, this isn’t a flex. I did consider leaving the number out altogether. I’ve kept it in because I want you to understand just how far beyond my own expectations this went. There was a time when buying myself that car felt like a sufficiently ambitious financial goal.</p>
+<p>And if you’re reading this on payday, wondering whether the little bit you managed to invest this month even counts, I remember that feeling rather well. That’s the part of the story I wanted to write down before I forgot what it felt like.</p>
+<p>The most misleading thing I could do is draw a graph that ends there, go back to the first dot and tell you I knew what I was doing.</p>
+<p>I was writing code.</p>
+<h2 id="in-the-beginning-i-just-wanted-to-get-good-at-my-job">In the beginning, I just wanted to get good at my job<a class="headerlink" href="#in-the-beginning-i-just-wanted-to-get-good-at-my-job" title="Permanent link">&para;</a></h2>
+<p>I studied computer science, finished engineering and went into software. In the beginning, my ambitions were fairly immediate. I wanted to be able to take something that existed in my head, sit down at a computer and make it work. I was delighted to discover that I could earn a living doing something I was quite happy to stay up half the night doing anyway.</p>
+<p>Of course, writing software for money came with a small complication. Somebody was actually going to use it.</p>
+<p>A feature that worked beautifully on my laptop could make a complete idiot of me in production. A payment could succeed and the customer could still be staring at a screen telling them it had failed. You could spend the whole afternoon fixing the code and still have to work out what had happened to the money.</p>
+<p>I became interested in that second problem. Where did the transaction get stuck? What did the customer see? Could I tell from the logs? If the same thing happened tomorrow, could the system sort it out without somebody having to call me?</p>
+<p>Over the years, the scope of what I did for a living grew. I went from writing individual pieces of software to building products, running engineering teams and eventually taking responsibility for technology as a CTO. I worked for a salary, I did consulting work and I spent a considerable part of my career inside startups.</p>
+<p>That’s where the money I first invested came from. Somebody paid me to solve a problem. I spent some of it living my life, and I managed to hang on to a portion of it long enough to buy something that might be worth more one day.</p>
+<p>It sounds almost embarrassingly straightforward when I put it like that. Getting myself to do it regularly took a little longer.</p>
+<h2 id="how-i-got-a-little-more-sorted-with-money">How I got a little more sorted with money<a class="headerlink" href="#how-i-got-a-little-more-sorted-with-money" title="Permanent link">&para;</a></h2>
+<p>For a good part of my career, I measured progress by what I was getting paid. Take the new offer, subtract the old salary, calculate the percentage increase and spend the next couple of days wondering whether I should have negotiated a little harder.</p>
+<p>Then there was the considerably less flattering calculation of how much of that increase I still had a year later.</p>
+<p>I used to invest. What took time was getting a little more organised about it. Mutual funds were a big part of that change for me. Some of my money went into tax-saving equity funds. I also invested in large-cap funds, and I bought shares directly.</p>
+<p>In the beginning, buying a fund felt like the accomplishment. I had made a financial decision, there were units against my name and I could go back to doing whatever I was doing. Eventually I became more interested in what I would do the following month. And the month after that.</p>
+<p>I started thinking about the money I wanted to invest while I was deciding what I could afford to spend. Earlier, the order of those two decisions was a little too convenient for me.</p>
+<p>There’s a particular danger in giving a software engineer an investment app. The poor fellow has spent his entire professional life being rewarded for finding something wrong and doing something about it. Now he has a screen full of red numbers, a perfectly functional button and an entire lunch break.</p>
+<p>Having a regular mutual fund habit helped. I could carry on investing through an ordinary, busy month without needing to have an intelligent opinion on every company in the country.</p>
+<p>I also redeemed units along the way. Some of my tax-saving investments ran their course and I took money out. There were fresh investments and withdrawals, and periods when I was far more organised about all this than others. If you saw the actual statements, you’d find plenty of small, unremarkable transactions. I’m rather fond of that part of the story. I recognise myself in it.</p>
+<p>Consider a bit of arithmetic I wish I’d appreciated earlier. On a portfolio of ₹5 lakh, an extra five percentage points of return in a year would give me ₹25,000. Finding another ₹5,000 a month to invest would put in ₹60,000 over the same year, before any return on it.</p>
+<p>For quite a while, the most useful thing I could do for my portfolio was get better at my day job.</p>
+<h2 id="somewhere-in-the-middle-of-all-this-i-bought-myself-a-car">Somewhere in the middle of all this, I bought myself a car<a class="headerlink" href="#somewhere-in-the-middle-of-all-this-i-bought-myself-a-car" title="Permanent link">&para;</a></h2>
+<p>I could probably work out what the money I spent on my car would be worth today had I invested it in a mutual fund instead.</p>
+<p>I have absolutely no intention of doing that calculation.</p>
+<p>I wanted a car. I worked for it, I bought it and I enjoyed the fact that I could. There was a very personal sense of achievement in being able to do something for myself that I’d spent a fair amount of time imagining.</p>
+<p>The funny thing about a purchase like that is how quickly it becomes ordinary. You go from carefully considering every feature and variant to being mildly irritated that you need to get petrol. Eventually, it’s just the car. You pick up the keys on your way out and barely give it a thought.</p>
+<p>Every once in a while, though, I think about how happy an earlier version of me would be to have that particular errand.</p>
+<p>I’m glad I bought it. I’m equally glad I kept investing afterwards. I needed to find out that I could spend a meaningful amount of money on something I wanted, enjoy it thoroughly and still go back to building up my investments. Otherwise I suspect I would have spent a large part of my working life postponing things for the benefit of a future version of me who already seemed to be getting a fairly good deal.</p>
+<h2 id="what-working-in-startups-taught-me-about-owning-shares">What working in startups taught me about owning shares<a class="headerlink" href="#what-working-in-startups-taught-me-about-owning-shares" title="Permanent link">&para;</a></h2>
+<p>Buying shares gave me a reason to look at businesses differently. At work I might be arguing for another engineer or a larger infrastructure budget. As a shareholder, I found myself asking what the business was getting in return for all that expenditure. I must confess I found the engineer’s arguments particularly persuasive.</p>
+<p>Then I made a few career decisions that looked fairly stupid by my old salary-hike calculation.</p>
+<p>At one point, I stayed on at a startup drawing considerably less than I could have earned elsewhere. I had equity, I was building something I cared about and I wanted to see what would happen if it worked.</p>
+<p>I’d love to tell you I had done a very sophisticated calculation of the opportunity cost. I had a rough idea of what I was giving up every month. I had absolutely no idea what I would eventually get for it.</p>
+<p>There’s a very real difference between those two numbers when the rent is due.</p>
+<p>Working for equity and investing my savings in a startup were two separate decisions. With the first, I was already spending most of my waking hours trying to make the business work. With the second, I had to decide whether I was comfortable writing a cheque and letting somebody else get on with it.</p>
+<p>As it turned out, I was.</p>
+<h2 id="i-seem-to-have-become-an-angel-investor">I seem to have become an angel investor<a class="headerlink" href="#i-seem-to-have-become-an-angel-investor" title="Permanent link">&para;</a></h2>
+<p>The accidental part was becoming an investor. I was very much aware of transferring the money.</p>
+<p>I’ve always had a weakness for an interesting engineering problem. Tell me you’re starting a company and I’ll probably ask what you’re building. Give me a reasonably interesting answer and there’s a good chance we’ll still be discussing it two hours later, having wandered from the original idea into infrastructure costs, customer behaviour and whether the whole thing could be done with a substantially smaller team.</p>
+<p>Somewhere along the way, a few of those conversations went a step further. I put in some of my own money.</p>
+<p>I had spent years looking at startups from the inside. Suddenly I was in the rather peculiar position of owning a tiny piece of a company where nobody needed me to fix anything on a Sunday.</p>
+<p>I quite liked this arrangement.</p>
+<p>Then came the waiting. With listed shares, I could open an app and find out within seconds how much poorer I’d become since breakfast. With these investments, there could be long stretches during which I had very little idea what my stake was worth to an actual buyer.</p>
+<p>Eventually, a few of those startups had exits. I got money back, and on the investments that worked out, considerably more than I had put in.</p>
+<p>I have to admit, there was something deeply satisfying about that first payout. For years, whenever I wanted to earn substantially more money, the answer had usually involved taking on substantially more responsibility. This time, something I had decided to do years earlier had paid off while I was busy doing something else.</p>
+<p>It took me a while to get used to the idea.</p>
+<h2 id="and-then-i-started-looking-at-property">And then I started looking at property<a class="headerlink" href="#and-then-i-started-looking-at-property" title="Permanent link">&para;</a></h2>
+<p>This is the bit I still find slightly unbelievable.</p>
+<p>I had become reasonably comfortable buying shares and mutual funds. I could decide how much I wanted to put in, start small and add to the investment later. Then I started investing in property and found myself having to think about money on an entirely different scale.</p>
+<p>I remember considering a piece of land and trying to work out what I’d have to pay for over and above the EMI. That was a very typical question for me to ask. I could understand the monthly instalment perfectly well. What bothered me was the possibility that I’d left an entire category of expenses out of the calculation.</p>
+<p>I found myself thinking about the initial payment, registration, the paperwork, the cost of borrowing and what I’d have left in the bank once I’d accounted for all of it. And then there was the rather important question of how long I’d be comfortable having that much money tied up in one place.</p>
+<p>With a mutual fund, I’d been able to redeem a few thousand rupees when I wanted to. I couldn’t exactly sell eleven square feet of a plot because I happened to need some cash on a Thursday.</p>
+<p>Property made me much more conscious of the difference between what I owned and what I could actually spend. It also made me revisit a question I thought I’d settled years earlier. How much of my future income was I comfortable committing in advance?</p>
+<p>That question mattered because I rather liked the freedom to take a lower salary for an interesting opportunity. It would have been a little ridiculous to spend years acquiring that freedom and then sign all of it away because a bank was willing to lend me money.</p>
+<p>Even writing the words “I started investing in property” feels a little odd. At some point in my life, owning my car had occupied roughly the same amount of mental space as an entire property decision did later. I wish I’d paused a little more often to appreciate what had changed in between.</p>
+<h2 id="the-ai-startup-im-particularly-excited-about">The AI startup I’m particularly excited about<a class="headerlink" href="#the-ai-startup-im-particularly-excited-about" title="Permanent link">&para;</a></h2>
+<p>One of the coolest companies I’ve put money into is an AI startup. I’m going to be deliberately vague about what it does because the engineer in me would give the whole thing away in about three sentences.</p>
+<p>I can, however, explain why I get so excited about this space.</p>
+<p>I remember sitting with a Django project open, typing out a prompt and getting back a model definition I could copy straight into my code. I was ridiculously excited about it. If you’d seen what I’d managed to generate that day, you’d probably wonder what all the fuss was about.</p>
+<p>I knew exactly how many times I’d written some variation of that code.</p>
+<p>That’s still the test I find most interesting when I look at an AI product. Show me the slightly tedious thing somebody has to do forty times on a perfectly ordinary Wednesday. Then let me watch what happens on Wednesday when you give them the product.</p>
+<p>How often do they have to correct it? What happens to the awkward cases? How much does it cost to run once the demo is over and real customers start uploading the most atrocious documents known to mankind?</p>
+<p>I can happily spend an entire evening on those questions. Having my own money involved does lend a certain urgency to the one about GPU bills.</p>
+<p>I’m excited about that investment. I’m also quite happy to leave its potential upside out of the number I use to decide how much freedom I have today.</p>
+<h2 id="what-it-took-to-cross-7-crore">What it took to cross ₹7 crore<a class="headerlink" href="#what-it-took-to-cross-7-crore" title="Permanent link">&para;</a></h2>
+<p>I’ve kept the actual amounts, dates and deal sizes private. This chart uses a fictional 13-year example to show how regular investments, uneven returns and a couple of startup payouts can change the shape of a portfolio. ₹7 crore is the milestone I crossed. The individual balances are illustrative.</p>
+<p><img alt="Illustrative 13-year portfolio rising to 7.18 crore with example payouts in years 10 and 12" src="../assets/financial-independence-portfolio.png" style="width:100%;border-radius:12px;margin:8px 0 24px" /></p>
+<p>For simplicity, the example treats property at its equity value, after deducting any outstanding loan. Moving money from mutual funds into a down payment doesn’t magically make me wealthier. The car is left out, as are unsold startup stakes. The example counts exit proceeds once, when they come in.</p>
+<p>What interests me most about this picture is how easy it is to overlook the years on the left. At this scale, the money going in then barely registers. At the time, finding that money in my monthly budget took far more thought than the graph gives me credit for.</p>
+<p>Then there are the jumps. A few investments worked out particularly well for me. I got to see interesting companies up close, occasionally early enough to invest in them, and some of them actually found an exit. I had a role in choosing where to put my money. I had very little say in who would eventually buy those companies, when they would do it or how much they would pay.</p>
+<p>I think about that quite often.</p>
+<h2 id="by-gods-grace">By God’s grace<a class="headerlink" href="#by-gods-grace" title="Permanent link">&para;</a></h2>
+<p>I’m very comfortable taking credit for the hours I’ve put in. Ask me about a particularly difficult project and, if you make the unfortunate mistake of looking interested, I can give you a fairly exhaustive account of how hard I worked on it.</p>
+<p>I find it much harder to account for the timing of things.</p>
+<p>How did I end up learning a skill I genuinely enjoyed at a time when it could earn me such a good living? How did I happen to be in a position to invest just when a few interesting opportunities came along? And how did enough of those decisions work out for me to be sitting here writing this?</p>
+<p>I can tell you what I did with an opportunity once I had it. I can’t take all the credit for having had it in the first place.</p>
+<p>When I say it’s God’s grace, that’s what I mean.</p>
+<p>I know how easily I could have put in the same hours, made equally sincere decisions and ended up with a very different outcome. I’m grateful for the work, for the opportunities, for the mistakes I could afford to recover from, and for the simple pleasure of being able to buy something I once spent a great deal of time dreaming about.</p>
+<p>I never thought all of this would happen to me. I really didn’t.</p>
+<h2 id="the-part-i-actually-wanted">The part I actually wanted<a class="headerlink" href="#the-part-i-actually-wanted" title="Permanent link">&para;</a></h2>
+<p>For all the attention I’ve given ₹7 crore in this piece, the question I cared about was a fairly personal one.</p>
+<p>If I wanted to spend the next six months building something that might make absolutely no money, could I do it without making a mess of the rest of my life?</p>
+<p>For a long time, every interesting idea came with a second, far less interesting problem. How soon could I get it to pay me? I could be genuinely curious about something on a Friday evening and have talked myself out of it by Sunday because I couldn’t see a sensible way to make the economics work quickly enough.</p>
+<p>Financial independence gave me the freedom to let a good question remain a question for a little longer.</p>
+<p>I still care about making money. I still negotiate. I still get annoyed when I realise I’ve left a GPU running overnight for absolutely no reason. Evidently, there is no amount of personal wealth at which I become comfortable with a completely avoidable infrastructure bill.</p>
+<p>But I can take my time deciding what deserves the next few years of my life. I can afford to be a beginner again. And if something I genuinely want to build turns out to be a terrible business, I can acknowledge that without immediately having to figure out how to pay for the month.</p>
+<p>The younger version of me would probably want to know which shares I bought, how much I put into each startup and what multiple I made when I got out.</p>
+<p>Fair enough. I’d have asked exactly the same questions.</p>
+<p>I think he’d be a little disappointed, though, if he could see what I’m doing with the freedom he worked so hard for.</p>
+<p>It’s late. I have a perfectly good reason to shut the laptop. There’s a small problem I’ve been trying to solve for the last couple of hours, and I think I’ve finally figured out what’s wrong.</p>
+<p>I’ll probably be here for another hour.</p>
+<p><em>The lovely thing is, I get to choose.</em></p>
+  </article>
+</div>
+
+<script>
+  const bar = document.getElementById('progress');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const total = document.body.scrollHeight - window.innerHeight;
+    bar.style.width = (scrolled / total * 100) + '%';
+  });
+</script>
+
+<footer>
+  <div class="footer-inner">
+    <p>
+      Written by <a href="https://aniketmaithani.net">Aniket Maithani</a> — 
+      Engineering Leader &amp; Fintech Consultant · India
+      <br><br>
+      Built with a Python script and raw HTML · No framework required
+    </p>
+  </div>
+</footer>
+</body>
+</html>
