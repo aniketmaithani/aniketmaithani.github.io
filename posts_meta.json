@@ -82,6 +82,26 @@
     "source_file": "/Users/aniketmaithani/blogger/posts/reflection-on-my-tech-journey.md"
   },
   {
+    "slug": "how-i-became-financially-independent",
+    "title": "How I Became Financially Independent, One Payday at a Time",
+    "date": "2026-01-25",
+    "date_display": "January 25, 2026",
+    "date_iso": "2026-01-25T00:00:00",
+    "author": "Aniket Maithani",
+    "tags": [
+      "personal",
+      "money",
+      "investing",
+      "career",
+      "startups",
+      "angel-investing"
+    ],
+    "description": "From buying my first car to crossing \u20b97 crore: mutual funds, startup equity, a few angel exits and property, and what financial independence actually bought me.",
+    "reading_time": 16,
+    "cover_image": "",
+    "source_file": "/Users/aniketmaithani/blogger/posts/how-i-became-financially-independent.md"
+  },
+  {
     "slug": "how-nginx-handles-concurrent-connections",
     "title": "How NGINX Handles Hundreds of Thousands of Concurrent Connections",
     "date": "2026-01-12",
