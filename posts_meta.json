@@ -17,7 +17,7 @@
     "description": "Most LLM products ship to production without anyone drawing a single diagram. After fifteen years in fintech, here is why I design the data flow on paper first \u2014 and how LLMs broke my old assumptions about protecting personal data.",
     "reading_time": 7,
     "cover_image": "",
-    "source_file": "posts/design-it-then-code-it.md"
+    "source_file": "/Users/aniketmaithani/blogger/posts/design-it-then-code-it.md"
   },
   {
     "slug": "side-project-adaptive-music",
@@ -138,5 +138,23 @@
     "reading_time": 5,
     "cover_image": "",
     "source_file": "/Users/aniketmaithani/blogger/posts/_template.md"
+  },
+  {
+    "slug": "i-never-knew-i-would-miss-you-this-much",
+    "title": "I Never Knew That One Day, I Would Miss You This Much",
+    "date": "2024-11-17",
+    "date_display": "November 17, 2024",
+    "date_iso": "2024-11-17T00:00:00",
+    "author": "Aniket Maithani",
+    "tags": [
+      "personal",
+      "life",
+      "love",
+      "reflections"
+    ],
+    "description": "A letter to someone who once occupied a significant part of my existence: on falling in love, grieving a future that never happened, and missing someone who is still very much alive.",
+    "reading_time": 15,
+    "cover_image": "",
+    "source_file": "/Users/aniketmaithani/blogger/posts/i-never-knew-i-would-miss-you-this-much.md"
   }
 ]
