@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Never Knew That One Day, I Would Miss You This Much — aniketmaithani.net</title>
+  <meta name="description" content="A letter to someone who once occupied a significant part of my existence: on falling in love, grieving a future that never happened, and missing someone who is still very much alive.">
+  <meta property="og:title" content="I Never Knew That One Day, I Would Miss You This Much — aniketmaithani.net">
+  <meta property="og:description" content="A letter to someone who once occupied a significant part of my existence: on falling in love, grieving a future that never happened, and missing someone who is still very much alive.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <style>
+
+@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:          #fafaf8;
+  --surface:     #ffffff;
+  --surface-2:   #f5f5f0;
+  --border:      #e8e8e4;
+  --text:        #1d1d1f;
+  --text-2:      #6e6e73;
+  --text-3:      #aeaeb2;
+  --accent:      #0071e3;
+  --accent-2:    #00b4d8;
+  --tag-bg:      #f0f0eb;
+  --tag-text:    #3a3a3c;
+  --code-bg:     #1e1e2e;
+  --code-text:   #cdd6f4;
+  --radius:      12px;
+  --radius-sm:   6px;
+  --font-sans:   'Newsreader', Georgia, serif;
+  --font-ui:     -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --font-mono:   'JetBrains Mono', 'SF Mono', monospace;
+  --shadow-sm:   0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow:      0 4px 24px rgba(0,0,0,.08);
+  --shadow-lg:   0 20px 60px rgba(0,0,0,.1);
+  --max-w:       680px;
+  --max-w-wide:  1100px;
+  --transition:  0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ── Navigation ── */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(250,250,248,.85);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 52px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-brand {
+  font-family: var(--font-ui);
+  font-size: 15px; font-weight: 600;
+  color: var(--text); text-decoration: none;
+  letter-spacing: -0.3px;
+}
+.nav-brand span { color: var(--accent); }
+.nav-links { display: flex; gap: 8px; }
+.nav-links a {
+  font-family: var(--font-ui);
+  font-size: 13px; font-weight: 400;
+  color: var(--text-2); text-decoration: none;
+  padding: 5px 12px; border-radius: 20px;
+  transition: all var(--transition);
+}
+.nav-links a:hover { background: var(--surface-2); color: var(--text); }
+
+/* ── Hero ── */
+.hero {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 80px 24px 60px;
+  border-bottom: 1px solid var(--border);
+}
+.hero-label {
+  font-family: var(--font-ui);
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 16px;
+}
+.hero h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 300; line-height: 1.1;
+  letter-spacing: -1.5px; color: var(--text);
+  max-width: 600px;
+}
+.hero h1 em { font-style: italic; color: var(--text-2); }
+.hero p {
+  font-family: var(--font-ui);
+  font-size: 15px; color: var(--text-2);
+  margin-top: 16px; max-width: 440px;
+  line-height: 1.6;
+}
+
+/* ── Tag filter bar ── */
+.filter-bar {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 24px 24px 0;
+  display: flex; gap: 8px; flex-wrap: wrap;
+  align-items: center;
+}
+.filter-label {
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3);
+  font-weight: 500; margin-right: 4px;
+}
+.filter-tag {
+  font-family: var(--font-ui);
+  font-size: 12px; font-weight: 500;
+  padding: 5px 14px; border-radius: 20px;
+  background: var(--tag-bg); color: var(--tag-text);
+  border: 1px solid transparent;
+  cursor: pointer; transition: all var(--transition);
+  text-decoration: none;
+}
+.filter-tag:hover, .filter-tag.active {
+  background: var(--text); color: var(--bg);
+}
+
+/* ── Post grid ── */
+.posts-section {
+  max-width: var(--max-w-wide);
+  margin: 0 auto;
+  padding: 32px 24px 80px;
+}
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2px;
+}
+.post-card {
+  background: var(--surface);
+  padding: 32px 28px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  transition: all var(--transition);
+  text-decoration: none; color: inherit;
+  display: block; position: relative;
+  overflow: hidden;
+}
+.post-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0;
+  width: 3px; height: 0;
+  background: linear-gradient(to bottom, var(--accent), var(--accent-2));
+  transition: height var(--transition);
+}
+.post-card:hover::before { height: 100%; }
+.post-card:hover { z-index: 1; box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+
+.card-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+.card-tag {
+  font-family: var(--font-ui);
+  font-size: 10px; font-weight: 600;
+  letter-spacing: 0.8px; text-transform: uppercase;
+  color: var(--accent); padding: 3px 0;
+}
+.card-title {
+  font-size: 18px; font-weight: 400;
+  line-height: 1.35; letter-spacing: -0.3px;
+  color: var(--text); margin-bottom: 10px;
+}
+.card-desc {
+  font-family: var(--font-ui);
+  font-size: 13px; color: var(--text-2);
+  line-height: 1.55; margin-bottom: 20px;
+}
+.card-meta {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3);
+}
+.card-meta .dot { width: 3px; height: 3px; background: var(--border); border-radius: 50%; }
+
+/* ── Post page ── */
+.post-container {
+  max-width: var(--max-w);
+  margin: 60px auto 100px;
+  padding: 0 24px;
+}
+.post-header { margin-bottom: 48px; }
+.post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.post-tag {
+  font-family: var(--font-ui);
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: var(--accent); text-decoration: none;
+  padding: 4px 10px; border-radius: 4px;
+  background: rgba(0,113,227,.06);
+  transition: all var(--transition);
+}
+.post-tag:hover { background: var(--accent); color: white; }
+.post-title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 400; line-height: 1.15;
+  letter-spacing: -1px; color: var(--text);
+  margin-bottom: 16px;
+}
+.post-meta {
+  display: flex; align-items: center; gap: 16px;
+  font-family: var(--font-ui); font-size: 13px; color: var(--text-2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0; margin-top: 20px;
+}
+.post-meta time { font-weight: 500; color: var(--text); }
+.post-meta .sep { color: var(--border); }
+
+/* ── Article content ── */
+.post-body { font-size: 17px; line-height: 1.75; }
+.post-body h2 {
+  font-size: 24px; font-weight: 400;
+  letter-spacing: -0.5px;
+  margin: 48px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.post-body h3 {
+  font-size: 19px; font-weight: 400;
+  margin: 36px 0 12px; color: var(--text);
+}
+.post-body p { margin-bottom: 20px; color: var(--text); }
+.post-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.post-body a:hover { text-decoration: none; }
+.post-body strong { font-weight: 600; }
+.post-body em { font-style: italic; color: var(--text-2); }
+.post-body ul, .post-body ol { margin: 0 0 20px 24px; }
+.post-body li { margin-bottom: 6px; }
+
+/* ── Code blocks ── */
+.post-body .code-block, .post-body pre {
+  background: var(--code-bg);
+  color: var(--code-text);
+  font-family: var(--font-mono);
+  font-size: 13.5px; line-height: 1.65;
+  padding: 24px 28px;
+  border-radius: var(--radius);
+  overflow-x: auto;
+  margin: 28px 0;
+  border: 1px solid rgba(255,255,255,.06);
+}
+.post-body code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  background: var(--surface-2);
+  color: #e06c75;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.post-body pre code {
+  background: transparent; color: inherit; padding: 0; border-radius: 0;
+}
+
+/* ── Blockquote ── */
+.post-body blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 28px 0; padding: 16px 24px;
+  background: rgba(0,113,227,.04);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-style: italic; color: var(--text-2);
+}
+
+/* ── Back link ── */
+.back-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-ui); font-size: 13px;
+  color: var(--text-2); text-decoration: none;
+  margin-bottom: 48px;
+  transition: color var(--transition);
+}
+.back-link:hover { color: var(--text); }
+.back-link svg { width: 14px; height: 14px; }
+
+/* ── Footer ── */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 40px 24px;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3);
+  letter-spacing: 0.2px;
+}
+footer a { color: var(--text-2); text-decoration: none; }
+footer a:hover { color: var(--text); }
+.footer-inner { max-width: var(--max-w-wide); margin: 0 auto; }
+
+/* ── Empty state ── */
+.empty-state {
+  text-align: center; padding: 80px 24px;
+  font-family: var(--font-ui); color: var(--text-3);
+}
+.empty-state h3 { font-size: 18px; margin-bottom: 8px; color: var(--text-2); }
+
+/* ── Tags page ── */
+.tags-section {
+  max-width: var(--max-w-wide);
+  margin: 60px auto;
+  padding: 0 24px 80px;
+}
+.tags-section h2 {
+  font-size: 13px; font-weight: 600;
+  letter-spacing: 1.2px; text-transform: uppercase;
+  color: var(--text-3); margin-bottom: 32px;
+}
+.tag-group { margin-bottom: 48px; }
+.tag-group-name {
+  font-family: var(--font-ui);
+  font-size: 20px; font-weight: 300;
+  letter-spacing: -0.3px;
+  color: var(--text); margin-bottom: 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+.tag-count {
+  font-size: 12px; font-weight: 600;
+  color: var(--accent);
+  background: rgba(0,113,227,.08);
+  padding: 3px 8px; border-radius: 10px;
+}
+.tag-posts { display: flex; flex-direction: column; gap: 2px; }
+.tag-post-link {
+  display: flex; align-items: baseline;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-decoration: none; color: var(--text);
+  font-size: 15px; transition: all var(--transition);
+  border-radius: 0;
+}
+.tag-post-link:hover { background: var(--surface-2); padding-left: 20px; }
+.tag-post-date {
+  font-family: var(--font-ui);
+  font-size: 12px; color: var(--text-3); flex-shrink: 0;
+}
+
+/* ── Reading progress bar ── */
+.progress-bar {
+  position: fixed; top: 52px; left: 0;
+  height: 2px; width: 0%;
+  background: linear-gradient(to right, var(--accent), var(--accent-2));
+  z-index: 200; transition: width 0.1s linear;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .nav-inner { padding: 0 16px; }
+  .hero { padding: 48px 16px 40px; }
+  .posts-section, .filter-bar, .tags-section { padding-left: 16px; padding-right: 16px; }
+  .posts-grid { grid-template-columns: 1fr; }
+  .post-container { padding: 0 16px; margin-top: 32px; }
+}
+
+
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/index.html" class="nav-brand">aniketmaithani<span>.net</span></a>
+    <div class="nav-links">
+      <a href="/index.html">Writing</a>
+      <a href="/tags.html">Tags</a>
+      <a href="https://aniketmaithani.net" target="_blank">Home</a>
+    </div>
+  </div>
+</nav>
+
+<div class="progress-bar" id="progress"></div>
+<div class="post-container">
+  <a class="back-link" href="../index.html">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M10 12L6 8l4-4"/>
+    </svg>
+    All posts
+  </a>
+  <header class="post-header">
+    <div class="post-tags"><a class="post-tag" href="../tags.html#personal">#personal</a><a class="post-tag" href="../tags.html#life">#life</a><a class="post-tag" href="../tags.html#love">#love</a><a class="post-tag" href="../tags.html#reflections">#reflections</a></div>
+    <h1 class="post-title">I Never Knew That One Day, I Would Miss You This Much</h1>
+    <div class="post-meta">
+      <time datetime="2024-11-17T00:00:00">November 17, 2024</time>
+      <span class="sep">·</span>
+      <span>Aniket Maithani</span>
+      <span class="sep">·</span>
+      <span>15 min read</span>
+    </div>
+  </header>
+  <article class="post-body">
+    <p>Sometimes, I wish somebody had told me, on the day I first met you, that I was about to meet someone who would occupy such a significant part of my existence. That years later, on an otherwise uneventful evening, I would be sitting somewhere, surrounded by everything I had once aspired to have, thinking about you and wondering how you were doing.</p>
+<p>Perhaps I would have paid a little more attention that day. Perhaps I would have looked at you a little longer. Perhaps I would have tried to remember every insignificant detail about that evening, knowing that someday, those insignificant details would become some of my most treasured possessions.</p>
+<p>It&rsquo;s funny how life works.</p>
+<p>You wake up one morning, completely oblivious to the fact that the course of your emotional existence is about to change. You go about your day, do your usual things, meet someone, have a conversation, and somewhere between the first few words and the eventual goodbye, something happens. Something so subtle that you barely recognise it at the time.</p>
+<p>And then, one day, you realise how incredibly difficult it has become to imagine your life without that person.</p>
+<p>I still remember the first time we met.</p>
+<p>I think it was probably one of the longest and deepest conversations I had ever had with someone I was meeting for the first time. There was something incredibly unusual about the ease with which we spoke. We spoke about your past, your previous relationship, the things you had been through, your anxieties, your struggles, and so many little pieces of your life that you had perhaps spent a considerable amount of time trying to make peace with.</p>
+<p>I remember listening to you.</p>
+<p>And God, how much I loved listening to you.</p>
+<p>There was something so incredibly beautiful about the way you spoke. The way you would move from one thought to another, sometimes leaving a thought unfinished because another one had suddenly become more important. The little expressions on your face, the occasional smile, the vulnerability that would momentarily surface when you spoke about something that had hurt you.</p>
+<p>I remember wondering how someone could carry so much within themselves and still have such a beautiful smile.</p>
+<p>There was a certain innocence about you. Something that I have struggled to articulate even to myself. You had experienced enough of the world to understand how cruel it could be, and yet there were parts of you that remained so wonderfully untouched by it.</p>
+<p>I found that extraordinarily beautiful.</p>
+<p>I don&rsquo;t remember the exact moment I started falling for you. I have tried to trace it back on numerous occasions. Perhaps it was somewhere during that first conversation. Perhaps it happened over the course of several conversations that followed. Perhaps it was when I started looking forward to hearing from you without having anything particularly important to discuss.</p>
+<p>Or perhaps it was the first time something good happened to me and my immediate instinct was to tell you about it.</p>
+<p>I think that&rsquo;s where it begins.</p>
+<p>When someone slowly becomes the involuntary recipient of your thoughts.</p>
+<p>When you see something ridiculously funny and immediately wonder how they would react to it. When you come across a song and think they might like it. When something goes terribly wrong and, despite having a hundred people you could speak to, there is only one voice you genuinely want to hear.</p>
+<p>You became that person for me.</p>
+<p>And I don&rsquo;t think you ever understood the enormity of what that meant.</p>
+<p>There were days when I would be occupied with a hundred different things. Work, responsibilities, people, ambitions, deadlines and the perpetual chaos that I have somehow managed to make a permanent feature of my existence. And somewhere amidst all of that, a small notification from you would make me smile like an absolute idiot.</p>
+<p>I miss being that idiot.</p>
+<p>I miss the excitement of getting to know you. I miss discovering little things about you, your likes, your dislikes, your peculiarities, the things that annoyed you, the things that made you laugh, the things you were passionate about and the things you pretended didn&rsquo;t bother you as much as they actually did.</p>
+<p>I miss the sheer joy of knowing that there was still so much left to discover about you.</p>
+<p>You see, when you begin loving someone, you become a rather enthusiastic student of their existence. You start remembering things that would otherwise have absolutely no relevance to your life. You remember the smallest details from conversations that the other person has probably forgotten ever took place.</p>
+<p>And somewhere along the way, their happiness becomes a matter of considerable personal importance.</p>
+<p>I wanted you to be happy.</p>
+<p>I wanted you to have mornings when you woke up without that inexplicable heaviness in your chest. I wanted you to have days when your mind was a kinder place to inhabit. I wanted you to experience the sort of affection that would allow you to be completely yourself, without constantly wondering whether you were being too much or too little for someone.</p>
+<p>I wanted to see you do everything you had ever spoken about doing.</p>
+<p>I wanted to be around when you finally achieved the things you doubted you were capable of achieving. I wanted to watch you grow, make mistakes, laugh at yourself, complain about the most inconsequential things and eventually find your own little corner of happiness in this extraordinarily complicated world.</p>
+<p>And somewhere, rather selfishly perhaps, I had imagined myself being a part of it.</p>
+<p>I had imagined a life with you in the most mundane ways imaginable.</p>
+<p>Sunday mornings. Completely unnecessary arguments about what to eat. Long drives with absolutely no destination in mind. Sitting in the same room, doing entirely different things, occasionally looking up at each other and smiling. Coming back home after an exhausting day and having someone to narrate the absolute absurdity of it all to.</p>
+<p>I had imagined growing older with you.</p>
+<p>And perhaps that was where I made my greatest mistake.</p>
+<p>I started creating memories of a future that hadn&rsquo;t happened yet.</p>
+<p>I had become emotionally attached to possibilities. To conversations we were yet to have, places we were yet to visit, experiences we were yet to share and a life that existed, in all its beautiful detail, somewhere inside my head.</p>
+<p>When things ended, I had to grieve all of it.</p>
+<p>How does one explain to someone that you are mourning something that never actually happened?</p>
+<p>How do you explain that you miss a home you never lived in, a morning you never woke up to, a journey you never took and a thousand ordinary evenings that you had somehow convinced yourself would eventually be yours?</p>
+<p>There is a peculiar kind of heartbreak in realising that two people can experience the same moments and attach entirely different meanings to them.</p>
+<p>Something that meant the world to me might have been an ordinary Tuesday for you.</p>
+<p>A conversation that I replayed in my head several times might have been something you had forgotten by the following morning.</p>
+<p>And I don&rsquo;t blame you for that.</p>
+<p>I wish I could. It would probably have made things considerably easier.</p>
+<p>I wish there was something terrible about you that I could hold on to. Something that would allow me to conveniently categorise you as a mistake and move on with the satisfaction of having escaped something unfortunate.</p>
+<p>Unfortunately, my memories of you are far too beautiful for that.</p>
+<p>Even today, when I think of you, my mind has this incredibly frustrating tendency to remember the good things first.</p>
+<p>Your laughter.</p>
+<p>Your smile.</p>
+<p>The way you would speak when you were genuinely excited about something.</p>
+<p>The little moments when you would let your guard down and allow me to see a slightly more vulnerable version of yourself.</p>
+<p>And then, somewhere in the middle of smiling at a memory, I remember that I cannot simply pick up my phone and speak to you anymore.</p>
+<p>That realisation still hurts.</p>
+<p>There were nights when I would lie awake trying to understand where I had gone wrong. I would revisit conversations, dissect sentences, analyse my behaviour and question whether I had misunderstood something along the way.</p>
+<p>Was I too available?</p>
+<p>Did I care too much?</p>
+<p>Did I express things too early?</p>
+<p>Should I have been a little more patient?</p>
+<p>Was there something fundamentally missing in me that would have made it easier for you to love me the way I loved you?</p>
+<p>For someone who has spent a considerable portion of his life solving problems, there is something extraordinarily humbling about encountering a problem that cannot be solved through intelligence, persistence or an unreasonable amount of effort.</p>
+<p>I could spend countless hours understanding the complexities of practically anything that interested me, and yet I couldn&rsquo;t figure out how to make the one person I loved feel the same way about me.</p>
+<p>And eventually, I had to accept that love doesn&rsquo;t work that way.</p>
+<p>You cannot earn your way into someone&rsquo;s heart through sincerity. You cannot compensate for the absence of a feeling by increasing the intensity of your own. You cannot negotiate affection, however reasonable you believe your case to be.</p>
+<p>That was an incredibly difficult lesson to learn.</p>
+<p>Especially because, somewhere deep within me, I had always believed that if you loved someone enough, cared for them enough and stood by them through enough of life&rsquo;s uncertainties, things would eventually fall into place.</p>
+<p>I was quite naive in that regard.</p>
+<p>Perhaps I still am.</p>
+<p>There are days when I genuinely believe that I have made peace with everything. Days when I am so occupied with life that your memory doesn&rsquo;t consciously cross my mind.</p>
+<p>And then something happens.</p>
+<p>A familiar song plays somewhere. Someone laughs in a way that vaguely resembles yours. I come across something that you would have found amusing. Sometimes, there is absolutely no trigger whatsoever.</p>
+<p>I could be sitting alone at two in the morning, working on something completely unrelated, and suddenly I find myself wondering whether you are sleeping well.</p>
+<p>Whether you are happy.</p>
+<p>Whether life has been kind to you.</p>
+<p>Whether you still worry about the things you once spoke to me about.</p>
+<p>Whether you have finally found some of the peace you deserved.</p>
+<p>And whether, on some completely ordinary evening, you ever think about me too.</p>
+<p>I often wonder what version of me exists in your memory.</p>
+<p>Am I someone you remember fondly? Someone who cared a little too much? Someone who complicated something that was otherwise simple for you? Or have I gradually become one of those people whose existence you acknowledge only when something accidentally reminds you of them?</p>
+<p>I don&rsquo;t know.</p>
+<p>And perhaps it is better that I don&rsquo;t.</p>
+<p>There is a strange comfort in leaving certain questions unanswered. At least that way, on days when I am particularly vulnerable, I can allow myself the luxury of believing that I meant something to you.</p>
+<p>That somewhere, in some small corner of your memory, there is a version of us that makes you smile.</p>
+<p>I miss you in ways that I find increasingly difficult to explain.</p>
+<p>I miss telling you things that have happened since we stopped speaking. There is so much that has changed. So many things I have accomplished, so many things I have failed at, so many ridiculous decisions I have made, so many experiences that I would have loved to narrate to you in unnecessarily elaborate detail.</p>
+<p>There are things about my life today that the person you knew would have been incredibly excited about.</p>
+<p>I wish you could have seen some of them.</p>
+<p>Sometimes I find myself mentally having conversations with you. I imagine what you would say, where you would interrupt me, what you would laugh at and which part of the entire story you would conveniently choose to focus on.</p>
+<p>And for a few fleeting seconds, everything feels familiar again.</p>
+<p>Then reality catches up.</p>
+<p>I think one of the saddest things about losing someone who is still very much alive is knowing that somewhere in this world, they are continuing to become a person you will never get to know.</p>
+<p>You have probably discovered new favourite songs. You might have developed new habits, acquired new interests, made new friends and formed opinions about things we never had the opportunity to discuss.</p>
+<p>There are probably new stories in your life that I know absolutely nothing about.</p>
+<p>And there was a time when I wanted to know even the most insignificant details of your day.</p>
+<p>Today, I don&rsquo;t even know what an ordinary day in your life looks like.</p>
+<p>How incredibly strange is that?</p>
+<p>Two people who once sat across from each other and spoke about some of the most intimate and vulnerable aspects of their existence can eventually become strangers carrying an extraordinary amount of information about each other.</p>
+<p>I know things about a version of you that perhaps doesn&rsquo;t exist anymore.</p>
+<p>And you know things about a version of me that I sometimes desperately wish I could meet again.</p>
+<p>Because I miss him too.</p>
+<p>I miss the person I was when I was falling in love with you. There was a certain softness in me, a certain excitement about life, an almost embarrassing amount of optimism about the future.</p>
+<p>I miss how effortlessly hopeful I was.</p>
+<p>I miss how beautiful the world appeared when there was even the slightest possibility of sharing it with you.</p>
+<p>I have grown since then. Life has taught me things that I would have happily remained ignorant about. I have become a little more guarded, a little more practical and considerably more careful about what I allow myself to expect from people.</p>
+<p>But occasionally, I wonder whether, in the process of protecting myself from experiencing that kind of pain again, I have also lost something incredibly beautiful about myself.</p>
+<p>The ability to love without constantly calculating the consequences of it.</p>
+<p>If I were given an opportunity to go back in time, knowing everything that I know today, would I still choose to meet you?</p>
+<p>I have asked myself this question more times than I would care to admit.</p>
+<p>And despite everything, I think I would.</p>
+<p>I would still sit across from you that first day.</p>
+<p>I would still listen to every little thing you had to say. I would still find myself fascinated by the way your mind worked. I would still laugh with you, worry about you, care for you and probably make the same ridiculous mistake of falling hopelessly in love with you.</p>
+<p>Although, this time, I would pay a little more attention.</p>
+<p>I would memorise the sound of your laughter with greater precision. I would take a little longer to say goodbye. I would appreciate the ordinary moments while they were still ordinary.</p>
+<p>And perhaps, when the time came, I would be a little kinder to myself.</p>
+<p>Because I have spent far too much time punishing myself for having loved you sincerely.</p>
+<p>There is nothing particularly shameful about having loved someone with everything you had to offer. There is nothing embarrassing about having believed in something beautiful, even if it eventually broke your heart.</p>
+<p>I wish you well.</p>
+<p>I genuinely do.</p>
+<p>I hope you have found reasons to smile that have nothing to do with pretending that everything is alright. I hope you have people around you who understand your silences, who are patient with your fears and who celebrate the little things that make you who you are.</p>
+<p>I hope you have learned to be a little less harsh on yourself.</p>
+<p>I hope life gives you the gentleness that I always felt you deserved.</p>
+<p>And somewhere, amidst all of those wishes, there is still a small, embarrassingly human part of me that wishes I could have been there to witness it.</p>
+<p>I don&rsquo;t know whether I will ever completely stop missing you. Perhaps, with time, the frequency will diminish. Perhaps there will come a day when I can revisit these memories without feeling that familiar heaviness in my chest.</p>
+<p>But I suspect there will always be certain songs, certain evenings, certain conversations and certain moments of inexplicable silence that will belong to you.</p>
+<p>I have made some peace with that.</p>
+<p>After all, you were once someone whose very existence made me extraordinarily happy. I cannot expect my heart to forget that simply because life had other plans.</p>
+<p>And if, by some extraordinary coincidence, you ever happen to read this, I hope you understand that there is no expectation attached to these words. You owe me no explanation, no apology, no response and certainly no return.</p>
+<p>I simply wanted to acknowledge something that I have spent a considerable amount of time carrying quietly within myself.</p>
+<p>That meeting you was one of the most beautiful things that happened to me.</p>
+<p>That loving you was one of the most honest things I have ever done.</p>
+<p>That losing you hurt in ways I am still occasionally discovering.</p>
+<p>And that even after everything, after all the time that has passed, after all the things that have changed, there are still evenings when I would give almost anything to sit across from you once again, just as I did the day we first met, and listen to you talk about absolutely everything and nothing.</p>
+<p>For a little while, I would like to forget that I know how our story ends.</p>
+<p>I would like to be that man again, sitting there, listening to you, smiling occasionally, completely unaware of how much you were going to mean to him.</p>
+<p>Completely unaware of how beautiful it was going to be.</p>
+<p>Completely unaware of how much it was going to hurt.</p>
+<p>And God, how I wish I could go back to that evening.</p>
+<p><strong>I miss you.</strong></p>
+<p>Far more than I have ever allowed myself to admit.</p>
+<p>And sometimes, on particularly quiet nights, far more than I know what to do with.</p>
+  </article>
+</div>
+
+<script>
+  const bar = document.getElementById('progress');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const total = document.body.scrollHeight - window.innerHeight;
+    bar.style.width = (scrolled / total * 100) + '%';
+  });
+</script>
+
+<footer>
+  <div class="footer-inner">
+    <p>
+      Written by <a href="https://aniketmaithani.net">Aniket Maithani</a> — 
+      Engineering Leader &amp; Fintech Consultant · India
+      <br><br>
+      Built with a Python script and raw HTML · No framework required
+    </p>
+  </div>
+</footer>
+</body>
+</html>
